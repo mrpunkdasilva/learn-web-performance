@@ -5,6 +5,7 @@ A study repository about web performance: why speed matters, how it affects busi
 ## Structure
 
 - `Writerside/` - documentation source written with JetBrains Writerside.
+- `Writerside/resources/` - source PDFs for the case studies and the Deloitte report.
 - `projects/domus-1/` - a React and TypeScript application used as a practice project for performance experiments.
 
 ## Documentation index
@@ -15,6 +16,11 @@ The documentation follows the Writerside table of contents defined in `Writersid
 - Domu 1
   - [Intro](Writerside/topics/Intro.md)
   - [Why performance matters](Writerside/topics/Why-performance-matters.md)
+- Estudos de caso
+  - [Estudos de caso](Writerside/topics/case-studies/Case-Studies.md)
+    - [Vodafone](Writerside/topics/case-studies/Vodafone.md)
+    - [QuintoAndar](Writerside/topics/case-studies/QuintoAndar.md)
+    - [Disney+ Hotstar](Writerside/topics/case-studies/DisneyPlus-Hotstar.md)
 - Appendix
   - [Deloitte article](Writerside/topics/Deloitte-Article.md)
 
