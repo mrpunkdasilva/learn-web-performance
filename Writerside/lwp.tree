@@ -9,5 +9,9 @@
     <toc-element topic="starter-topic.md"/>
     <toc-element toc-title="Domu 1">
         <toc-element topic="Intro.md"/>
+        <toc-element topic="Why-performance-matters.md"/>
+    </toc-element>
+    <toc-element toc-title="Appendix">
+        <toc-element topic="Deloitte-Article.md"/>
     </toc-element>
 </instance-profile>
