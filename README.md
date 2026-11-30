@@ -4,8 +4,19 @@ A study repository about web performance: why speed matters, how it affects busi
 
 ## Structure
 
-- `Writerside/` - documentation source written with JetBrains Writerside. Start with `Writerside/topics/Intro.md` for setup and `Writerside/topics/Why-performance-matters.md` for the motivation behind the studies.
+- `Writerside/` - documentation source written with JetBrains Writerside.
 - `projects/domus-1/` - a React and TypeScript application used as a practice project for performance experiments.
+
+## Documentation index
+
+The documentation follows the Writerside table of contents defined in `Writerside/lwp.tree`, with `starter-topic.md` as the start page:
+
+- [Starter topic](Writerside/topics/starter-topic.md)
+- Domu 1
+  - [Intro](Writerside/topics/Intro.md)
+  - [Why performance matters](Writerside/topics/Why-performance-matters.md)
+- Appendix
+  - [Deloitte article](Writerside/topics/Deloitte-Article.md)
 
 ## Requirements
 
