@@ -56,7 +56,3 @@ O atraso de entrada era uma das principais influências na INP, por causa da gra
 - Percentual de páginas com INP "boa" (abaixo de 200 ms) subiu de 42% para 78%; apenas 6,9% permaneceram na faixa "ruim".
 - Aumento de **36% ano a ano no volume de conversões**, entendidas como novos clientes em potencial que agendaram uma visita ao imóvel.
 
-## Fontes
-
-- [PDF do estudo em `resources/`](../../resources/case-study-quintoandarpdf.pdf)
-- [Estudo original no web.dev](https://web.dev/case-studies/quintoandar-inp?hl=pt-br)

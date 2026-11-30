@@ -10,6 +10,8 @@
     <toc-element toc-title="Domu 1">
         <toc-element topic="Intro.md"/>
         <toc-element topic="Why-performance-matters.md"/>
+        <toc-element topic="How-to-start-measuring-CrUX.md"/>
+        <toc-element topic="Next-Step-Real-User-Monitoring.md"/>
     </toc-element>
     <toc-element toc-title="Case Studies" topic="Case-Studies.md">
         <toc-element topic="Vodafone.md"/>

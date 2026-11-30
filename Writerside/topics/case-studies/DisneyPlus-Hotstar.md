@@ -33,7 +33,3 @@ A biblioteca de navegação espacial lia a posição de todos os elementos focá
 - Tempo de renderização da página inicial caiu 31% em Tizen (3,24 s) e 25,2% em WebOS (4,39 s).
 - Visualizações de cards por semana por usuário subiram de **111 para 226**, um aumento de 100%.
 
-## Fontes
-
-- [PDF do estudo em `resources/`](../../resources/case-study-disneyplus.pdf)
-- [Estudo original no web.dev](https://web.dev/case-studies/hotstar-inp?hl=pt-br)

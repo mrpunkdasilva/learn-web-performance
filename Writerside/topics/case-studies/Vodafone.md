@@ -34,8 +34,3 @@ O aumento do DCL mostra que a melhora do LCP não veio de um carregamento inicia
 > Testamos novas soluções, medimos resultados, mantemos o que funcionou e questionamos o que não deu certo, aprendendo com os erros. Chamamos isso de "Experimentar, aprender rápido".
 >
 > Davide Grossi, Head de Marketing Digital, Business
-
-## Fontes
-
-- [PDF do estudo em `resources/`](../../resources/case-study-vodafone.pdf)
-- [Estudo original no web.dev](https://web.dev/case-studies/vodafone?hl=pt-br)
