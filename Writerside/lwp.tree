@@ -11,10 +11,10 @@
         <toc-element topic="Intro.md"/>
         <toc-element topic="Why-performance-matters.md"/>
     </toc-element>
-    <toc-element toc-title="Estudos de caso" topic="case-studies/Case-Studies.md">
-        <toc-element topic="case-studies/Vodafone.md"/>
-        <toc-element topic="case-studies/QuintoAndar.md"/>
-        <toc-element topic="case-studies/DisneyPlus-Hotstar.md"/>
+    <toc-element toc-title="Case Studies" topic="Case-Studies.md">
+        <toc-element topic="Vodafone.md"/>
+        <toc-element topic="QuintoAndar.md"/>
+        <toc-element topic="DisneyPlus-Hotstar.md"/>
     </toc-element>
     <toc-element toc-title="Appendix">
         <toc-element topic="Deloitte-Article.md"/>
